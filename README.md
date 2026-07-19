@@ -1,36 +1,60 @@
-# Simple Calculator (CLI)
+# 🧮 Modern Calculator
 
-## 📌 Objective
-A command-line calculator built using Python that performs basic arithmetic operations.
+A modern desktop calculator application built using **Python** and **CustomTkinter**. It provides a clean dark-themed interface and supports basic arithmetic operations with keyboard shortcuts.
+
+---
 
 ## ✨ Features
-- Addition
-- Subtraction
-- Multiplication
-- Division
-- Handles invalid input
-- Prevents division by zero
-- Menu-driven interface
+
+- ➕ Addition
+- ➖ Subtraction
+- ✖ Multiplication
+- ➗ Division
+- 📊 Percentage
+- 🔢 Decimal number support
+- ⌫ Backspace
+- 🗑 Clear button
+- ⌨ Keyboard support
+- 🌙 Modern dark-themed UI
+- ⚡ Error handling for invalid expressions
+
+---
 
 ## 🛠 Technologies Used
-- Python 3
 
-## ▶️ How to Run
+- Python 3
+- CustomTkinter
+
+---
+
+## 📷 Screenshot
+
+![Calculator Screenshot](calculator.png)
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository
 
 ```bash
-py calculator.py
+git clone https://github.com/rainazohreenn/synent-task1-calculator-raina.git
 ```
 
-## 📷 Sample Output
+2. Install the required package
 
+```bash
+pip install customtkinter
 ```
-===== Simple Calculator =====
-1. Addition
-2. Subtraction
-3. Multiplication
-4. Division
-5. Exit
+
+3. Run the application
+
+```bash
+py calculator_gui.py
 ```
+
+---
 
 ## 👩‍💻 Author
-Raina Zohreen N
+
+**Raina Zohreen N**
