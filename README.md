@@ -1,6 +1,6 @@
 # 🧮 Modern Calculator
 
-A modern desktop calculator application built using **Python** and **CustomTkinter**. It provides a clean dark-themed interface and supports basic arithmetic operations with keyboard shortcuts.
+A modern desktop calculator application built using **Python** and **CustomTkinter**.
 
 ---
 
@@ -11,12 +11,11 @@ A modern desktop calculator application built using **Python** and **CustomTkint
 - ✖ Multiplication
 - ➗ Division
 - 📊 Percentage
-- 🔢 Decimal number support
+- 🔢 Decimal support
 - ⌫ Backspace
 - 🗑 Clear button
 - ⌨ Keyboard support
-- 🌙 Modern dark-themed UI
-- ⚡ Error handling for invalid expressions
+- 🌙 Dark Theme
 
 ---
 
@@ -41,7 +40,7 @@ A modern desktop calculator application built using **Python** and **CustomTkint
 git clone https://github.com/rainazohreenn/synent-task1-calculator-raina.git
 ```
 
-2. Install the required package
+2. Install CustomTkinter
 
 ```bash
 pip install customtkinter
